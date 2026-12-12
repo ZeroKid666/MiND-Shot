@@ -8031,7 +8031,7 @@
       }
     ],
     "last_poll_health": {
-      "at": 1797020530,
+      "at": 1797071822,
       "errors": []
     },
     "last_weekly_summary": null,
@@ -18868,13 +18868,13 @@
       "zscore_revert_btc": 1796431509.994777
     },
     "telegram_ui": {
-      "last_ok_at": 1797020530,
+      "last_ok_at": 1797071823,
       "offset": 937337738
     }
   },
   "rsi2_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797004800,
+    "last_signal_bar": 1797048000,
     "ml": {
       "cal": {
         "a": 0.9621687491189596,
@@ -19112,7 +19112,7 @@
   },
   "stoch_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797004800,
+    "last_signal_bar": 1797048000,
     "ml": {
       "cal": {
         "a": 1.013941971083132,
@@ -19354,7 +19354,7 @@
   },
   "vwap_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797004800,
+    "last_signal_bar": 1797048000,
     "ml": {
       "cal": {
         "a": 0.9869375628708208,
@@ -19586,7 +19586,7 @@
   },
   "vwap_revert_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797004800,
+    "last_signal_bar": 1797048000,
     "ml": {
       "cal": {
         "a": 0.9877394852055735,
@@ -19818,7 +19818,7 @@
   },
   "zscore_revert_btc": {
     "active_trade": null,
-    "last_signal_bar": 1797004800,
+    "last_signal_bar": 1797048000,
     "ml": {
       "cal": {
         "a": 0.9745693203758646,
