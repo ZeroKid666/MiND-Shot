@@ -9635,7 +9635,7 @@
       }
     ],
     "last_poll_health": {
-      "at": 1798010028,
+      "at": 1798037598,
       "errors": []
     },
     "last_weekly_summary": null,
@@ -12898,9 +12898,22 @@
         "observed_execution": {
           "entry": 1524.17,
           "entry_at": 1797988389,
-          "last_observed_at": 1798010028,
+          "exit": 1494.88,
+          "exit_at": 1798037598,
+          "kind": "tp_observed",
+          "last_observed_at": 1798037598,
           "model": "sampled_price_v1",
-          "status": "open"
+          "result": {
+            "entry_fill": 1523.865166,
+            "exit_fill": 1495.1789760000001,
+            "fees_per_unit": 1.5095220710000001,
+            "gross_per_unit": 29.289999999999964,
+            "net_per_unit": 27.176667928999898,
+            "net_r": 0.3312540329970713,
+            "net_won": true,
+            "slippage_per_unit": 0.6038100000000668
+          },
+          "status": "closed"
         },
         "outcome": {
           "exit_bar": 1797984000,
@@ -22798,8 +22811,8 @@
         "R sum is not portfolio return; costs are configured scenarios."
       ],
       "probabilities_validated": false,
-      "sampled_closed": 114,
-      "sampled_net_r_sum": 27.95647293040989,
+      "sampled_closed": 115,
+      "sampled_net_r_sum": 28.287726963406964,
       "signals": 117
     },
     "risk_per_trade_pct": 15.0,
@@ -22811,13 +22824,13 @@
       "zscore_revert_btc": 1796431509.994777
     },
     "telegram_ui": {
-      "last_ok_at": 1798010029,
+      "last_ok_at": 1798037599,
       "offset": 937337738
     }
   },
   "rsi2_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797984000,
+    "last_signal_bar": 1798012800,
     "ml": {
       "cal": {
         "a": 0.9613521473736378,
@@ -23055,7 +23068,7 @@
   },
   "stoch_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797984000,
+    "last_signal_bar": 1798012800,
     "ml": {
       "cal": {
         "a": 1.0124414435674431,
@@ -23297,7 +23310,7 @@
   },
   "vwap_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797984000,
+    "last_signal_bar": 1798012800,
     "ml": {
       "cal": {
         "a": 0.9902712098571991,
@@ -23535,7 +23548,7 @@
   },
   "vwap_revert_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797984000,
+    "last_signal_bar": 1798012800,
     "ml": {
       "cal": {
         "a": 0.9800611663664647,
@@ -23773,7 +23786,7 @@
   },
   "zscore_revert_btc": {
     "active_trade": null,
-    "last_signal_bar": 1797984000,
+    "last_signal_bar": 1798012800,
     "ml": {
       "cal": {
         "a": 0.9854719333064209,
